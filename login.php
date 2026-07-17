@@ -196,12 +196,7 @@ $page_title = 'Login - iCare Hospital';
                 <button type="submit" class="btn-login">Login</button>
             </form>
 
-            <div class="demo-credentials">
-                <span class="demo-label"><i class="fas fa-info-circle"></i> Demo Credentials:</span>
-                <p><strong>Admin:</strong> admin@medicare.com / admin123</p>
-                <p><strong>Patient:</strong> patient@example.com / password123</p>
-                <p><strong>Doctor:</strong> doctor@example.com / doctor123</p>
-            </div>
+           
 
             <div class="login-footer">
                 <p>Don't have an account? <a href="signup.php">Sign Up</a></p>
