@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /central/
+Disallow: /hospitals/*/admin/
+Disallow: /hospitals/*/includes/
+Sitemap: http://localhost/medicare-global/sitemap.php

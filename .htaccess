@@ -1,0 +1,25 @@
+# ===== SECURITY =====
+Options -Indexes
+
+<FilesMatch "\.(env|ini|log|sh|sql|bak)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# ===== SEO URLs =====
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# ===== CUSTOM ERROR PAGES =====
+ErrorDocument 404 /404.php
+ErrorDocument 403 /404.php
+ErrorDocument 500 /404.php
+
+# ===== SECURITY HEADERS =====
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
