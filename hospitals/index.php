@@ -80,7 +80,7 @@ $hospitals = Database::getAllHospitals();
 <div class="top-bar">
     <div class="container">
         <div>
-            <span><i class="fas fa-phone"></i> Global: +1 (555) 123-4567</span>
+            <span><i class="fas fa-phone"></i> Global: 0717328976</span>
             <span style="margin-left: 20px;"><i class="fas fa-envelope"></i> global@medicare.com</span>
         </div>
         <div>
@@ -172,7 +172,7 @@ $hospitals = Database::getAllHospitals();
             </div>
             <div class="footer-col">
                 <h4>Contact</h4>
-                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-phone"></i> 0717328976</p>
                 <p><i class="fas fa-envelope"></i> global@medicare.com</p>
             </div>
         </div>

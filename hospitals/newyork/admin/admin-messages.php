@@ -11,6 +11,12 @@ require_once '../../../config/database.php';
 $hospital_slug = 'newyork';
 $db = Database::getHospital($hospital_slug);
 
+// Handle success message from URL (from reply-message.php)
+$success_message = '';
+if (isset($_GET['success'])) {
+    $success_message = htmlspecialchars($_GET['success']);
+}
+
 // Handle Delete
 if (isset($_GET['delete']) && is_numeric($_GET['delete'])) {
     $id = intval($_GET['delete']);
@@ -18,7 +24,7 @@ if (isset($_GET['delete']) && is_numeric($_GET['delete'])) {
         $stmt = $db->prepare("DELETE FROM messages WHERE id = ?");
         $stmt->bind_param("i", $id);
         if ($stmt->execute()) {
-            $message = "✅ Message deleted!";
+            $success_message = "✅ Message deleted!";
         }
     }
 }
@@ -30,7 +36,7 @@ if (isset($_GET['read']) && is_numeric($_GET['read'])) {
         $stmt = $db->prepare("UPDATE messages SET status = 'read' WHERE id = ?");
         $stmt->bind_param("i", $id);
         if ($stmt->execute()) {
-            $message = "✅ Message marked as read!";
+            $success_message = "✅ Message marked as read!";
         }
     }
 }
@@ -81,6 +87,26 @@ $page_title = 'Messages - Admin';
         .actions { display: flex; gap: 4px; flex-wrap: wrap; }
         .alert { padding: 12px 20px; border-radius: 8px; margin-bottom: 15px; }
         .alert-success { background: #d4edda; color: #155724; border-left: 4px solid #28a745; }
+        /* Added styles for auto-hide alert */
+        .alert-dismissible {
+            position: relative;
+            padding-right: 40px;
+        }
+        .alert-dismissible .close {
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #155724;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+        .alert-dismissible .close:hover {
+            opacity: 1;
+        }
         @media (max-width: 768px) {
             .header { flex-direction: column; text-align: center; }
             .table { font-size: 0.8rem; }
@@ -99,8 +125,11 @@ $page_title = 'Messages - Admin';
             </div>
         </div>
         <div class="content">
-            <?php if (isset($message)): ?>
-                <div class="alert alert-success"><?php echo $message; ?></div>
+            <?php if ($success_message): ?>
+                <div class="alert alert-success alert-dismissible">
+                    <?php echo $success_message; ?>
+                    <button type="button" class="close" onclick="this.parentElement.style.display='none';">&times;</button>
+                </div>
             <?php endif; ?>
 
             <table class="table">
@@ -141,5 +170,20 @@ $page_title = 'Messages - Admin';
             <div style="margin-top:15px;text-align:center;color:#888;">Showing <?php echo count($messages); ?> messages</div>
         </div>
     </div>
+    <!-- Auto-hide alert after 5 seconds -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const alert = document.querySelector('.alert');
+            if (alert) {
+                setTimeout(function() {
+                    alert.style.transition = 'opacity 0.5s';
+                    alert.style.opacity = '0';
+                    setTimeout(function() {
+                        alert.style.display = 'none';
+                    }, 500);
+                }, 5000);
+            }
+        });
+    </script>
 </body>
 </html>

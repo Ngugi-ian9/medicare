@@ -93,14 +93,14 @@ $page_title = 'Contact Us - iCare Hospital';
                     <div class="contact-card">
                         <i class="fas fa-map-marker-alt"></i>
                         <h3>Address</h3>
-                        <p>123 Health Lane</p>
-                        <p>Wellness City</p>
+                        <p>123 Mombasa</p>
+                        <p>Mombasa City</p>
                     </div>
                     <div class="contact-card">
                         <i class="fas fa-phone"></i>
                         <h3>Phone</h3>
-                        <p>(555) 123-4567</p>
-                        <p>Emergency: (555) 999-9999</p>
+                        <p>0713456780</p>
+                        <p>Emergency: 0734214359</p>
                     </div>
                     <div class="contact-card">
                         <i class="fas fa-envelope"></i>

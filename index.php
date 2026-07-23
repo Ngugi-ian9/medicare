@@ -1,6 +1,3 @@
-<?php
-session_start();
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -103,7 +100,15 @@ session_start();
             color: #fff;
             text-align: center;
         }
-        .hospital-card-header .icon { font-size: 3rem; display: block; margin-bottom: 10px; }
+        .hospital-card-header .icon { 
+            display: block; 
+            margin-bottom: 10px; 
+        }
+        .hospital-card-header .icon img {
+            height: 60px;
+            width: auto;
+            filter: brightness(0) invert(1);
+        }
         .hospital-card-header h2 { font-size: 1.6rem; }
         .hospital-card-header p { opacity: 0.85; }
         .hospital-card-body { padding: 25px; }
@@ -163,7 +168,7 @@ session_start();
 <div class="top-bar">
     <div class="container">
         <div>
-            <span><i class="fas fa-phone"></i> Global: +1 (555) 123-4567</span>
+            <span><i class="fas fa-phone"></i> Global: 0713632107</span>
             <span style="margin-left: 20px;"><i class="fas fa-envelope"></i> global@medicare.com</span>
         </div>
         
@@ -205,14 +210,17 @@ session_start();
         <!-- New York Hospital - Blue Theme -->
         <a href="hospitals/newyork/" class="hospital-card">
             <div class="hospital-card-header theme-ny">
-                <span class="icon">🗽</span>
-                <h2>MediCare New York</h2>
-                <p>Manhattan, NY, USA</p>
+                <span class="icon">
+                    <!-- "WE CARE HOSPITAL" logo from newyork/images/logo.png -->
+                    <img src="newyork/images/logo.png" alt="We Care Hospital" style="height:50px;" />
+                </span>
+                <h2>MediCare Mombasa</h2>
+                <p>Mombasa, Kenya</p>
             </div>
             <div class="hospital-card-body">
-                <p><i class="fas fa-phone"></i> (555) 111-1111</p>
-                <p><i class="fas fa-envelope"></i> ny@medicare.com</p>
-                <p><i class="fas fa-map-marker-alt"></i> 123 5th Ave, New York, NY 10001</p>
+                <p><i class="fas fa-phone"></i> 0713456780</p>
+                <p><i class="fas fa-envelope"></i> mombasa@medicare.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 1-1 Mombasa, Kenya</p>
                 <div class="badges">
                     <span>🏥 50+ Doctors</span>
                     <span>🚨 24/7 Emergency</span>
@@ -227,14 +235,17 @@ session_start();
         <!-- London Hospital - Red Theme -->
         <a href="hospitals/london/" class="hospital-card">
             <div class="hospital-card-header theme-london">
-                <span class="icon">🇬🇧</span>
-                <h2>MediCare London</h2>
-                <p>Westminster, UK</p>
+                <span class="icon">
+                    <!-- "WE CARE HOSPITAL" logo from newyork/images/logo.png -->
+                    <img src="newyork/images/logo.png" alt="We Care Hospital" style="height:50px;" />
+                </span>
+                <h2>MediCare Nairobi</h2>
+                <p>Nairobi, Kenya</p>
             </div>
             <div class="hospital-card-body">
-                <p><i class="fas fa-phone"></i> (555) 222-2222</p>
-                <p><i class="fas fa-envelope"></i> london@medicare.com</p>
-                <p><i class="fas fa-map-marker-alt"></i> 10 Downing St, London, UK</p>
+                <p><i class="fas fa-phone"></i>0782344670</p>
+                <p><i class="fas fa-envelope"></i> nairobi@medicare.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 1-1 Nairobi, Kenya</p>
                 <div class="badges">
                     <span>🏥 40+ Doctors</span>
                     <span>🚨 24/7 Emergency</span>
@@ -249,14 +260,17 @@ session_start();
         <!-- Tokyo Hospital - Green Theme -->
         <a href="hospitals/tokyo/" class="hospital-card">
             <div class="hospital-card-header theme-tokyo">
-                <span class="icon">🗾</span>
-                <h2>MediCare Tokyo</h2>
-                <p>Shibuya, Japan</p>
+                  <span class="icon">
+                    <!-- "WE CARE HOSPITAL" logo from newyork/images/logo.png -->
+                    <img src="newyork/images/logo.png" alt="We Care Hospital" style="height:50px;" />
+                </span>
+                <h2>MediCare Eldoret</h2>
+                <p>Eldoret, Kenya</p>
             </div>
             <div class="hospital-card-body">
-                <p><i class="fas fa-phone"></i> (555) 333-3333</p>
-                <p><i class="fas fa-envelope"></i> tokyo@medicare.com</p>
-                <p><i class="fas fa-map-marker-alt"></i> 1-1 Shibuya, Tokyo, Japan</p>
+                <p><i class="fas fa-phone"></i>0786435670</p>
+                <p><i class="fas fa-envelope"></i> eldoret@medicare.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 1-1 Eldoret, Kenya</p>
                 <div class="badges">
                     <span>🏥 35+ Doctors</span>
                     <span>🚨 24/7 Emergency</span>
@@ -290,14 +304,14 @@ session_start();
             <div class="footer-col">
                 <h4>Our Locations</h4>
                 <ul>
-                    <li><a href="hospitals/newyork/">🇺🇸 New York</a></li>
-                    <li><a href="hospitals/london/">🇬🇧 London</a></li>
-                    <li><a href="hospitals/tokyo/">🇯🇵 Tokyo</a></li>
+                    <li><a href="hospitals/newyork/">Mombasa</a></li>
+                    <li><a href="hospitals/london/">Nairobi</a></li>
+                    <li><a href="hospitals/tokyo/">Eldoret</a></li>
                 </ul>
             </div>
             <div class="footer-col">
                 <h4>Contact</h4>
-                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-phone"></i> 0745367890</p>
                 <p><i class="fas fa-envelope"></i> global@medicare.com</p>
             </div>
         </div>

@@ -1,9 +1,9 @@
 <?php
 session_start();
-$hospital_name = "Tokyo";
-$hospital_phone = "(555) 333-3333";
-$hospital_email = "tokyo@medicare.com";
-$hospital_address = "1-1 Shibuya, Tokyo, Japan";
+$hospital_name = "Eldoret";
+$hospital_phone = "0786435670";
+$hospital_email = "eldoret@medicare.com";
+$hospital_address = "1-1 Eldoret, Kenya";
 ?>
 <!DOCTYPE html>
 <html lang="en">

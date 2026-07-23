@@ -234,7 +234,7 @@ $page_title = 'Book Appointment - iCare Hospital';
                 <div class="form-row">
                     <div class="form-group">
                         <label>Phone Number *</label>
-                        <input type="tel" name="phone" placeholder="(555) 123-4567" required />
+                        <input type="tel" name="phone" placeholder="0700000000" required />
                     </div>
                     <div class="form-group">
                         <label>Department / Specialty</label>

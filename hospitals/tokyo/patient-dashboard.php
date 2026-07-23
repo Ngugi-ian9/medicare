@@ -187,16 +187,13 @@ $page_title = 'Patient Dashboard - iCare Hospital';
                 <span class="label">Request Refill</span>
                 <span class="desc">Prescription refill</span>
             </a>
+         
             <a href="profile.php" class="action-card">
                 <span class="icon">⚙️</span>
                 <span class="label">Profile</span>
                 <span class="desc">Update your info</span>
             </a>
-            <a href="billing.php" class="action-card">
-                <span class="icon">💰</span>
-                <span class="label">Billing</span>
-                <span class="desc">View billing history</span>
-            </a>
+           
         </div>
 
         <!-- Recent Appointments -->

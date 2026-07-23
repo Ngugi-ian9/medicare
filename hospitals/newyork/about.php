@@ -65,7 +65,7 @@ $page_title = 'About Us - iCare Hospital';
 <body>
     <div class="top-bar">
         <div class="container">
-            <div><span><i class="fas fa-phone"></i> (555) 123-4567</span><span style="margin-left:20px;"><i class="fas fa-envelope"></i> info@medicare.com</span></div>
+            <div><span><i class="fas fa-phone"></i> 0798654532</span><span style="margin-left:20px;"><i class="fas fa-envelope"></i> info@medicare.com</span></div>
             <div>
                 <a href="login.php"><i class="fas fa-sign-in-alt"></i> Login</a>
                 <a href="signup.php"><i class="fas fa-user-plus"></i> Sign Up</a>
@@ -137,7 +137,7 @@ $page_title = 'About Us - iCare Hospital';
     <footer class="footer">
         <div class="container">
             <div class="grid">
-                <div><h3>🏥 iCare Hospital</h3><p>123 Health Lane, Wellness City</p><p><i class="fas fa-phone"></i> (555) 123-4567</p><p><i class="fas fa-envelope"></i> info@medicare.com</p></div>
+                <div><h3>🏥 iCare Hospital</h3><p>123 Mombasa City</p><p><i class="fas fa-phone"></i> 0798654532</p><p><i class="fas fa-envelope"></i> info@medicare.com</p></div>
                 <div><h4>Quick Links</h4><ul><li><a href="index.php">Home</a></li><li><a href="about.php">About</a></li><li><a href="services.php">Services</a></li><li><a href="contact.php">Contact</a></li></ul></div>
                 <div><h4>Patient</h4><ul><li><a href="login.php">Login</a></li><li><a href="signup.php">Sign Up</a></li><li><a href="appointment.php">Book Appointment</a></li></ul></div>
                 <div><h4>Other Locations</h4><ul><li><a href="../../index.php">🌍 All Hospitals</a></li></ul></div>

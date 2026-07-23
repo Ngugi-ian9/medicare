@@ -93,11 +93,7 @@ $page_title = 'Login - MediCare Global';
                 <button type="submit" class="btn-primary">Login</button>
             </form>
             
-            <div class="demo-credentials">
-                <p><strong>Demo Credentials:</strong></p>
-                <p>Admin: admin@medicare.com / admin123</p>
-                <p>Patient: patient@example.com / password123</p>
-            </div>
+          
             
             <div class="auth-footer">
                 <p>Don't have an account? <a href="signup.php">Sign Up</a></p>

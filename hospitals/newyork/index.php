@@ -1,9 +1,9 @@
 <?php
 session_start();
-$hospital_name = "New York";
-$hospital_phone = "(555) 111-1111";
-$hospital_email = "ny@medicare.com";
-$hospital_address = "123 5th Ave, New York, NY 10001";
+$hospital_name = "Nairobi";
+$hospital_phone = "0782343670";
+$hospital_email = "nairobi@medicare.com";
+$hospital_address = "123 Main St, Nairobi, Kenya";
 ?>
 <!DOCTYPE html>
 <html lang="en">
